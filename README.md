@@ -203,6 +203,10 @@ A site is up when it answers with a status below 400 within 10 seconds, after at
 - You need uptime percentages for a contract. This repo stores the results but does not calculate them.
 - The site you watch runs in the same Catalyst project. If the project has a problem, the monitor has it too.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run

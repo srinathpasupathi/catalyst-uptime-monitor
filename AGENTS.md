@@ -21,7 +21,7 @@ Uptime monitor on Catalyst by Zoho. Two Node functions, four Data Store tables, 
 - Always pass the app to the service class, so calls run with the scope you chose. That is `new Datastore(app)` and `new Mail(app)`.
 - ZCQL is `Datastore.executeZCQLQuery()`. There is no need for `@zcatalyst/zcql`.
 - Rows come back as `{ TableName: {...} }`. Int columns are strings. ROWID is too large for a JavaScript number, so keep it as a string.
-- A SELECT returns at most 300 rows, without a warning when there are more.
+- A SELECT returns at most 300 rows by default, without a warning when there are more.
 - SDK calls have no timeout, and API errors are plain objects, not `Error`.
 - The SDK can send a write twice after a connection error. Do not take `DUPLICATE_VALUE` as proof that another run won. Read `run_owner`.
 - A conditional UPDATE is not a lock; use an insert into a unique column. The insert of `lock_name` decides which run has the lease.
@@ -36,3 +36,7 @@ Uptime monitor on Catalyst by Zoho. Two Node functions, four Data Store tables, 
 - Do not add `site_url`, `problem` or `cause` to the status function.
 - Do not put text into ZCQL. Only `int()` values go in.
 - Do not make the lease shorter than 15 minutes, the time a job function can run.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
