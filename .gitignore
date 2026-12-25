@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+# Has your email addresses in it
+functions/check_sites/catalyst-config.json
+REPO.json

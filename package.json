@@ -1,0 +1,11 @@
+{
+  "name": "catalyst-uptime-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/check_sites && npm ci --prefix functions/uptime_status",
+    "test": "node --test"
+  }
+}

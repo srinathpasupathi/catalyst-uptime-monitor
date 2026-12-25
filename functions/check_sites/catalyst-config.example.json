@@ -1,0 +1,15 @@
+{
+  "deployment": {
+    "name": "check_sites",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "ALERT_FROM": "sender-verified-in-catalyst@example.com",
+      "ALERT_TO": "you@example.com",
+      "FAILURES_BEFORE_ALERT": "3",
+      "SUCCESSES_BEFORE_RECOVERY": "2",
+      "KEEP_RESULTS_DAYS": "30"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

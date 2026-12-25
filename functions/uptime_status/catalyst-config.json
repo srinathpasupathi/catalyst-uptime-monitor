@@ -1,0 +1,9 @@
+{
+  "deployment": {
+    "name": "uptime_status",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {}
+  },
+  "execution": { "main": "index.js" }
+}
