@@ -35,7 +35,7 @@ Uptime monitor on Catalyst by Zoho. Two Node functions, four Data Store tables, 
 - Do not mark an email as sent before sending it.
 - Do not add `site_url`, `problem` or `cause` to the status function.
 - Do not put text into ZCQL. Only `int()` values go in.
-- Do not make the lease shorter than 15 minutes, the time a job function can run.
+- Do not make the lease shorter than 15 minutes, the time a job function can run by default.
 
 ## Limits
 
